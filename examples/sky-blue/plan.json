@@ -1,0 +1,309 @@
+{
+ "title": "Why is the sky blue?",
+ "size": [
+  1080,
+  1920
+ ],
+ "captions": true,
+ "scenes": [
+  {
+   "say": "Why is the sky blue?",
+   "camera": "push",
+   "items": [
+    {
+     "type": "path",
+     "d": "M 870 380 A 110 110 0 1 1 650 380 A 110 110 0 1 1 870 380",
+     "fill": "gold",
+     "width": 10
+    },
+    {
+     "type": "path",
+     "d": "M 760 220 L 760 175 M 760 540 L 760 585 M 600 380 L 555 380 M 920 380 L 965 380 M 647 267 L 615 235 M 873 267 L 905 235 M 647 493 L 615 525 M 873 493 L 905 525",
+     "width": 9
+    },
+    {
+     "type": "path",
+     "d": "M 300 640 C 300 470 560 450 560 620 C 560 730 430 740 430 860 L 430 900",
+     "width": 28
+    },
+    {
+     "type": "path",
+     "d": "M 450 1000 A 20 20 0 1 1 410 1000 A 20 20 0 1 1 450 1000",
+     "fill": "ink",
+     "width": 10
+    },
+    {
+     "type": "text",
+     "text": "WHY IS THE SKY",
+     "x": 500,
+     "y": 1180,
+     "size": 88
+    },
+    {
+     "type": "text",
+     "text": "BLUE?",
+     "x": 500,
+     "y": 1320,
+     "size": 130,
+     "color": "blue",
+     "at": "blue"
+    }
+   ]
+  },
+  {
+   "say": "Sunlight looks white, but it's really every colour mixed together.",
+   "items": [
+    {
+     "type": "path",
+     "d": "M 340 520 A 120 120 0 1 1 100 520 A 120 120 0 1 1 340 520",
+     "fill": "gold",
+     "width": 10
+    },
+    {
+     "type": "path",
+     "d": "M 345 520 L 560 520",
+     "width": 12
+    },
+    {
+     "type": "text",
+     "text": "WHITE LIGHT",
+     "x": 500,
+     "y": 330,
+     "size": 84,
+     "at": "white"
+    },
+    {
+     "type": "path",
+     "d": "M 560 520 L 930 380",
+     "stroke": "red",
+     "width": 14,
+     "at": "every"
+    },
+    {
+     "type": "path",
+     "d": "M 560 520 L 930 470",
+     "stroke": "gold",
+     "width": 14
+    },
+    {
+     "type": "path",
+     "d": "M 560 520 L 930 560",
+     "stroke": "green",
+     "width": 14
+    },
+    {
+     "type": "path",
+     "d": "M 560 520 L 930 650",
+     "stroke": "blue",
+     "width": 14
+    },
+    {
+     "type": "text",
+     "text": "ALL COLOURS",
+     "x": 500,
+     "y": 900,
+     "size": 100,
+     "at": "mixed"
+    }
+   ]
+  },
+  {
+   "say": "When it hits the air, tiny gas molecules bounce the light around.",
+   "items": [
+    {
+     "type": "path",
+     "d": "M 40 1220 Q 500 1000 960 1220",
+     "width": 12
+    },
+    {
+     "type": "path",
+     "d": "M 40 1040 Q 500 780 960 1040",
+     "stroke": "blue",
+     "width": 7
+    },
+    {
+     "type": "text",
+     "text": "AIR",
+     "x": 860,
+     "y": 960,
+     "size": 70,
+     "color": "blue"
+    },
+    {
+     "type": "path",
+     "d": "M 334 700 A 34 34 0 1 1 266 700 A 34 34 0 1 1 334 700",
+     "fill": "grey",
+     "width": 8,
+     "at": "molecules"
+    },
+    {
+     "type": "path",
+     "d": "M 554 620 A 34 34 0 1 1 486 620 A 34 34 0 1 1 554 620",
+     "fill": "grey",
+     "width": 8
+    },
+    {
+     "type": "path",
+     "d": "M 734 720 A 34 34 0 1 1 666 720 A 34 34 0 1 1 734 720",
+     "fill": "grey",
+     "width": 8
+    },
+    {
+     "type": "path",
+     "d": "M 464 860 A 34 34 0 1 1 396 860 A 34 34 0 1 1 464 860",
+     "fill": "grey",
+     "width": 8
+    },
+    {
+     "type": "path",
+     "d": "M 120 330 L 280 680 L 500 630 L 420 830 L 680 730 L 900 560",
+     "stroke": "gold",
+     "width": 9,
+     "at": "bounce"
+    }
+   ]
+  },
+  {
+   "say": "Blue light has short, choppy waves, so it scatters the most.",
+   "camera": "push",
+   "items": [
+    {
+     "type": "text",
+     "text": "RED: LONG WAVES",
+     "x": 500,
+     "y": 380,
+     "size": 76,
+     "color": "red"
+    },
+    {
+     "type": "path",
+     "d": "M 80 560 C 230 420 330 420 480 560 S 730 700 880 560",
+     "stroke": "red",
+     "width": 13
+    },
+    {
+     "type": "text",
+     "text": "BLUE: SHORT WAVES",
+     "x": 500,
+     "y": 820,
+     "size": 76,
+     "color": "blue",
+     "at": "short"
+    },
+    {
+     "type": "path",
+     "d": "M 80 1000 C 110 940 140 940 170 1000 S 230 1060 260 1000 S 320 940 350 1000 S 410 1060 440 1000 S 500 940 530 1000 S 590 1060 620 1000 S 680 940 710 1000 S 770 1060 800 1000 S 860 940 890 1000",
+     "stroke": "blue",
+     "width": 13
+    },
+    {
+     "type": "text",
+     "text": "SCATTERS MOST!",
+     "x": 500,
+     "y": 1240,
+     "size": 96,
+     "at": "scatters"
+    }
+   ]
+  },
+  {
+   "say": "So blue light reaches your eyes from every direction.",
+   "items": [
+    {
+     "type": "path",
+     "d": "M 570 900 A 70 70 0 1 1 430 900 A 70 70 0 1 1 570 900",
+     "width": 10
+    },
+    {
+     "type": "path",
+     "d": "M 478 884 L 481 880 M 518 884 L 521 880",
+     "width": 12
+    },
+    {
+     "type": "path",
+     "d": "M 500 970 L 500 1170 M 500 1030 L 415 1110 M 500 1030 L 585 1110 M 500 1170 L 435 1300 M 500 1170 L 565 1300",
+     "width": 10
+    },
+    {
+     "type": "path",
+     "d": "M 160 470 L 425 800 M 425 800 L 380 790 M 425 800 L 418 755",
+     "stroke": "blue",
+     "width": 10,
+     "at": "every"
+    },
+    {
+     "type": "path",
+     "d": "M 500 440 L 500 790 M 500 790 L 470 750 M 500 790 L 530 750",
+     "stroke": "blue",
+     "width": 10
+    },
+    {
+     "type": "path",
+     "d": "M 840 470 L 575 800 M 575 800 L 620 790 M 575 800 L 582 755",
+     "stroke": "blue",
+     "width": 10
+    },
+    {
+     "type": "path",
+     "d": "M 100 760 L 405 870 M 405 870 L 360 875 M 405 870 L 375 838",
+     "stroke": "blue",
+     "width": 10
+    },
+    {
+     "type": "path",
+     "d": "M 900 760 L 595 870 M 595 870 L 640 875 M 595 870 L 625 838",
+     "stroke": "blue",
+     "width": 10
+    },
+    {
+     "type": "text",
+     "text": "EVERY DIRECTION",
+     "x": 500,
+     "y": 340,
+     "size": 84
+    }
+   ]
+  },
+  {
+   "say": "That's why the whole sky looks blue.",
+   "camera": "pull",
+   "items": [
+    {
+     "type": "path",
+     "d": "M 60 300 L 940 300 L 940 1150 L 60 1150 Z",
+     "fill": "#8EC5FF",
+     "width": 10
+    },
+    {
+     "type": "path",
+     "d": "M 60 1150 L 60 1050 Q 250 900 450 1050 Q 650 920 940 1060 L 940 1150 Z",
+     "fill": "green",
+     "width": 10
+    },
+    {
+     "type": "path",
+     "d": "M 840 480 A 80 80 0 1 1 680 480 A 80 80 0 1 1 840 480",
+     "fill": "gold",
+     "width": 9
+    },
+    {
+     "type": "path",
+     "d": "M 220 560 C 200 500 280 470 310 510 C 330 460 420 470 420 530 C 470 530 470 600 420 600 L 240 600 C 190 600 190 560 220 560 Z",
+     "fill": "white",
+     "width": 9
+    },
+    {
+     "type": "text",
+     "text": "BLUE SKY",
+     "x": 500,
+     "y": 1320,
+     "size": 130,
+     "color": "blue",
+     "at": "blue"
+    }
+   ]
+  }
+ ],
+ "voice": "voice.mp3",
+ "words": "words.json"
+}

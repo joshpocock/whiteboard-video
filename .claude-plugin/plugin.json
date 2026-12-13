@@ -1,0 +1,8 @@
+{
+  "name": "whiteboard-video",
+  "description": "Turn any idea into a hand-drawn whiteboard video: Claude draws every line live with a marker hand, rendered free on your machine.",
+  "version": "1.0.0",
+  "author": {"name": "Josh Pocock"},
+  "license": "MIT",
+  "keywords": ["whiteboard", "animation", "explainer", "doodle", "faceless", "video", "hyperframes"]
+}

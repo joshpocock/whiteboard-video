@@ -1,0 +1,5 @@
+{
+  "name": "whiteboard-video",
+  "owner": {"name": "Josh Pocock"},
+  "plugins": [{"name": "whiteboard-video", "source": "./", "description": "Any idea in, a hand-drawn whiteboard video out, drawn stroke by stroke."}]
+}
