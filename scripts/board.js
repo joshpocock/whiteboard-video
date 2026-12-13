@@ -29,6 +29,10 @@
       const m = { it: it, el: el };
       if (it.type === "path") {
         m.len = el.getTotalLength();
+        // one dash as long as the path, a gap longer than the path plus the round cap: offset len + cap hides it fully
+        m.cap = (parseFloat(el.getAttribute("stroke-width")) || 8) + 4;
+        el.setAttribute("stroke-dasharray", m.len + " " + (m.len + 2 * m.cap + 10));
+        el.setAttribute("stroke-dashoffset", m.len + m.cap);
         m.dur = it.draw != null ? it.draw : Math.min(2.4, Math.max(0.16, (m.len * k) / WB.speed));
       } else {
         const bb = (it.type === "text" ? el : el.querySelector("image")).getBBox();
@@ -70,7 +74,7 @@
       t += tr;
       // the draw itself
       if (it.type === "path") {
-        tl.fromTo(m.el, { strokeDashoffset: m.len }, { strokeDashoffset: 0, duration: d, ease: "none", immediateRender: true }, t);
+        tl.fromTo(m.el, { strokeDashoffset: m.len + m.cap }, { strokeDashoffset: 0, duration: d, ease: "none", immediateRender: true }, t);
         if (it.fill) tl.set(m.el, { attr: { "fill-opacity": 1 } }, t + d);
       } else {
         const rect = document.getElementById("clip-" + si + "-" + ii);
